@@ -51,7 +51,7 @@ page_head('Chambres d’hôtes à Marrakech', '', 'home');
     <li><?= icon('pool') ?><b>Piscine</b><span>Au centre du riad</span></li>
     <li><?= icon('ac') ?><b>Climatisation</b><span>Dans chaque chambre</span></li>
     <li><?= icon('fridge') ?><b>Réfrigérateur</b><span>Et coin préparation</span></li>
-    <li><?= icon('dinner') ?><b>Buffet</b><span>Petit-déjeuner et dîner</span></li>
+    <li><?= icon('dinner') ?><b>Buffet</b><span>Petit-déjeuner , déjeuner et dîner</span></li>
   </ul>
 </section>
 
